@@ -12,6 +12,15 @@ Thank you for considering contributing to our projects!
 6. **Keep PRs focused** - One logical change per PR (aim for 100-300 lines)
 7. **Document your changes** - Update README/docs if needed
 
+## Issue and PR Templates
+
+Templates live only in
+[clouatre-labs/.github](https://github.com/clouatre-labs/.github) and every
+repository inherits them. GitHub fills them in when you open an issue or pull
+request in the browser. From the command line, read them with
+`gh repo view --json issueTemplates,pullRequestTemplates`, because `--body` and
+`--body-file` apply no template.
+
 ## Commit Signing and Merge Strategy
 
 All repositories in this organization enforce signed commits via
